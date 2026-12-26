@@ -1,0 +1,11 @@
+Clone the repository and enter its directory. Use Python 3.13 and run:
+
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m streamlit run app.py
+
+On Windows PowerShell, activate with .venv\Scripts\Activate.ps1.
+
+Original deployment reference
+https://github.com/pik1989/Cancer-Risk-Prediction
